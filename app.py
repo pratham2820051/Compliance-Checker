@@ -254,7 +254,6 @@ with tab1:
                 st.session_state.compliance_results = results
                 st.session_state.specs = specs
             st.success("✅ Compliance check complete! Go to Compliance Report tab.")
-            st.balloons()
 
 # ── Report Tab ────────────────────────────────────────────────────────────────
 with tab2:
